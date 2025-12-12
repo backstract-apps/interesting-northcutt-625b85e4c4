@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: interesting-northcutt-625b85e4c4-srv
+spec:
+  selector:
+    app: interesting-northcutt-625b85e4c4
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
